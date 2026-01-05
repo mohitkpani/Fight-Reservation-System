@@ -16,7 +16,7 @@ public class Flight {
 			System.out.println("2. BOOK SEAT");
 			System.out.println("3. CANCEL BOOKING");
 			System.out.println("4. EXIT");
-			System.out.println("Enter your choice.");
+			System.out.println("ENTER YOUR CHOICE.");
 			choice = sc.nextInt();
 			
 			if(choice == 1) {
@@ -133,3 +133,4 @@ public class Flight {
 		}
 	}
 }
+
